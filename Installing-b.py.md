@@ -8,5 +8,8 @@ and
 - Build the application
 `make build`
 
+- Copy the `.env.example` to `.env` and change creds
+- Do not touch the hosts
+
 - Run the application
 `bash run_server.sh`
