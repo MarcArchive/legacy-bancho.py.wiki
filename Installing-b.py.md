@@ -9,4 +9,4 @@ and
 `make build`
 
 - Run the application
-bash run_server.sh
+`bash run_server.sh`
