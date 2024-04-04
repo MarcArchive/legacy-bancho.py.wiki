@@ -1,0 +1,12 @@
+# Installing b.py on a local enviroment
+
+- Bind mysql-server and redis-server on following **Docker** adress
+172.18.0.1
+and 
+127.0.0.0 as primary
+
+- Build the application
+`make build`
+
+- Run the application
+bash run_server.sh
